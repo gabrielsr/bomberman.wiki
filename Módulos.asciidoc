@@ -52,6 +52,8 @@ GameOverEvent:: Quando uma entidade não possuir mais health ou availableTries.
 
 === Testes
 
+noDecrementHealthTest:: Testa se na colisão de dois Character não gerará para nenhum dos dois.
+
 decrementHealthTest:: Testa contagem de vidas: decremento
 
 increaseHealthTest:: Testa contagem de vidas: incremento
@@ -59,8 +61,6 @@ increaseHealthTest:: Testa contagem de vidas: incremento
 destroyifHealthZeroTest:: Destroy se as vidas da Entidade chegaram a zero. 
 
 recreateIfHasMoreTriesTest:: Se um character possui mais tentativas, recria o personagem na casa inicial e com invencibilidade.
-
-gameOverIfHasNoMoreTriesTest:: Se um character não possui mais health ou availableTries cria um GameOverEvent para este character.
 
 
 Bomb Module
