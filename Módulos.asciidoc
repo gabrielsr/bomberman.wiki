@@ -31,6 +31,7 @@ Components que interagem com este módulo:
 * Life
 ** health (número de danos que a entity pode receber sem que seja iniciada uma nova tentativa)
 ** availableTries (número de tentativas)
+** lifeType (tipo da entity, Character ou Monster)
 
 === System
 
